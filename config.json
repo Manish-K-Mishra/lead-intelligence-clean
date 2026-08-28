@@ -1,0 +1,62 @@
+{
+  "rubric": {
+    "weights": {
+      "intent": 0.35,
+      "recency": 0.25,
+      "company_size": 0.20,
+      "industry": 0.20
+    },
+    "intent_scores": {
+      "Inbound demo request": 10,
+      "Referral": 9,
+      "Sales call": 7,
+      "Webinar attendee": 6,
+      "Content download": 4,
+      "LinkedIn outreach": 3,
+      "Unknown Source": 5
+    },
+    "company_size_bands": [
+      {"min": 1, "max": 10, "score": 4},
+      {"min": 11, "max": 49, "score": 7},
+      {"min": 50, "max": 500, "score": 10},
+      {"min": 501, "max": 5000, "score": 8},
+      {"min": 5001, "max": 20000, "score": 5},
+      {"min": 20001, "max": 1000000000, "score": 3}
+    ],
+    "industry_scores": {
+      "SaaS": 10,
+      "Software": 10,
+      "Technology": 9,
+      "FinTech": 9,
+      "Cybersecurity": 9,
+      "Analytics": 9,
+      "EdTech": 8,
+      "Enterprise Software": 8,
+      "Supply Chain": 8,
+      "Logistics": 8,
+      "Finance": 7,
+      "Healthcare": 7,
+      "Insurance": 7,
+      "Manufacturing": 7,
+      "Retail": 7,
+      "Marketing": 7,
+      "Energy": 6,
+      "Education": 6,
+      "Real Estate": 6,
+      "Pharmaceuticals": 6,
+      "Consulting": 6,
+      "Travel": 6,
+      "Media": 5,
+      "Agriculture": 5,
+      "Legal": 5,
+      "Hospitality": 4,
+      "Events": 4,
+      "Government": 4,
+      "Unknown Sector": 5
+    },
+    "unknown_category_score": 5,
+    "qualified_threshold": 7.0,
+    "rejected_threshold": 4.5,
+    "minimum_confidence_for_auto_decision": 0.75
+  }
+}

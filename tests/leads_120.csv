@@ -1,0 +1,121 @@
+name,company,company_size,industry,source,last_interaction_date
+Alice Chen_load001,CloudScale AI_load001,50,SaaS,Inbound demo request,2024-01-15
+Bob Rodriguez_load002,TechVentures Inc_load002,8,SaaS,LinkedIn outreach,2024-01-20
+Carol Singh_load003,National Bank Corp_load003,5000,Finance,Content download,2023-12-01
+David Moore_load004,StartupXYZ_load004,3,SaaS,Referral,2024-01-18
+Emma Thompson_load005,RetailWorks Solutions_load005,200,Retail,Inbound demo request,2023-11-10
+Frank Liu_load006,Healthcare Systems Ltd_load006,1200,Healthcare,Sales call,2024-01-12
+Grace Lee_load007,Manufacturing Co_load007,450,Manufacturing,Webinar attendee,2023-10-05
+Henry Park_load008,EdTech Innovations_load008,75,EdTech,Content download,2024-01-14
+Iris Patel_load009,Logistics Global_load009,800,Logistics,LinkedIn outreach,2023-09-20
+Jack White_load010,Digital Marketing Agency_load010,120,Marketing,Inbound demo request,2024-01-19
+Karen Miller_load011,InsurancePro_load011,600,Insurance,Sales call,2023-12-15
+Leon Chen_load012,FinTech Startup_load012,25,FinTech,Referral,2024-01-17
+Maya Desai_load013,Agricultural Tech_load013,45,Agriculture,Content download,2024-01-16
+Nathan Brooks_load014,Enterprise Solutions Corp_load014,3500,Software,Inbound demo request,2024-01-13
+Olivia Garcia_load015,Local Restaurant Group_load015,12,Hospitality,LinkedIn outreach,2023-08-30
+Pamela White_load016,Pharma Research Inc_load016,2200,Pharmaceuticals,Sales call,2023-11-25
+Quinn Matthews_load017,Consulting Firm_load017,180,Consulting,Webinar attendee,2024-01-11
+Rachel Kim_load018,Government Agency_load018,800,Government,Content download,2023-12-10
+Samuel Lee_load019,Cybersecurity Startup_load019,60,Cybersecurity,Referral,2024-01-09
+Tina Patel_load020,Energy Solutions_load020,900,Energy,Inbound demo request,2023-10-18
+Uma Singh_load021,Event Planning Co_load021,35,Events,LinkedIn outreach,2024-01-08
+Victor Moore_load022,Real Estate Platform_load022,250,Real Estate,Sales call,2024-01-06
+Wendy Zhang_load023,Fashion Brand_load023,400,Retail,Content download,2024-01-05
+Xavier Lopez_load024,Data Analytics Firm_load024,110,Analytics,Webinar attendee,2023-12-22
+Yuki Tanaka_load025,Travel Technology_load025,55,Travel,Referral,2024-01-04
+Zara Hassan_load026,Education Institution_load026,600,Education,Inbound demo request,2023-12-05
+Aaron Benj_load027,Supply Chain Co_load027,320,Supply Chain,LinkedIn outreach,2024-01-02
+Bella Cross_load028,Legal Services Firm_load028,90,Legal,Sales call,2023-11-30
+Cassandra Jones_load029,Media & Entertainment_load029,150,Media,Content download,2024-01-01
+Test_MissingSize_load030,Test Inc_load030,NA,SaaS,Inbound demo request,2024-01-20
+Test_VeryLargeEnterprise_load031,Global Fortune 500 Corp_load031,50000,Enterprise Software,Inbound demo request,2024-01-20
+Test_Solo_load032,John Doe Consulting_load032,1,Consulting,LinkedIn outreach,2024-01-20
+Test_StaleInteraction_load033,Old Company Inc_load033,100,Manufacturing,Sales call,2022-06-15
+Test_RecentEngagement_load034,Hot Lead Corp_load034,200,SaaS,Inbound demo request,2024-01-20
+Test_MissingDate_load035,Mystery Co_load035,150,Technology,,
+Test_UnknownIndustry_load036,Mysterious Startup_load036,15,Unknown Sector,Referral,2024-01-19
+Test_VeryRecentSignup_load037,Brand New Startup_load037,2,SaaS,Inbound demo request,2024-01-20
+Test_MultipleInteractions_load038,Active Company_load038,500,Finance,Inbound demo request,2024-01-20
+Test_NoSourceInfo_load039,Source Unknown Corp_load039,300,Retail,Unknown Source,2024-01-18
+Test_HighValueMatch_load040,Perfect Fit Enterprise_load040,2000,SaaS,Inbound demo request,2024-01-20
+Test_LowValueNiche_load041,Niche Small Op_load041,5,Agriculture,LinkedIn outreach,2024-01-15
+Test_MissingName_load042,MissingCompany_load042,400,Consulting,Sales call,2024-01-19
+Test_NameOnly_load043,James Wilson_load043,NA,NA,NA,NA
+Test_PartialData_load044,Tech Partial_load044,NA,SaaS,,2024-01-20
+Test_WeekOldInteraction_load045,Week Old Corp_load045,250,Logistics,Webinar attendee,2024-01-13
+Test_MidMarketSoft_load046,Mid Market Software_load046,1500,SaaS,Content download,2024-01-18
+Test_StartupShutdown_load047,Failed Startup_load047,8,SaaS,Referral,2023-05-01
+Test_GovernmentBuyer_load048,Government Tech_load048,3000,Government,Sales call,2024-01-17
+Test_SMBAverage_load049,Average SMB Co_load049,120,Retail,Inbound demo request,2024-01-19
+Alice Chen_load050,CloudScale AI_load050,50,SaaS,Inbound demo request,2024-01-15
+Bob Rodriguez_load051,TechVentures Inc_load051,8,SaaS,LinkedIn outreach,2024-01-20
+Carol Singh_load052,National Bank Corp_load052,5000,Finance,Content download,2023-12-01
+David Moore_load053,StartupXYZ_load053,3,SaaS,Referral,2024-01-18
+Emma Thompson_load054,RetailWorks Solutions_load054,200,Retail,Inbound demo request,2023-11-10
+Frank Liu_load055,Healthcare Systems Ltd_load055,1200,Healthcare,Sales call,2024-01-12
+Grace Lee_load056,Manufacturing Co_load056,450,Manufacturing,Webinar attendee,2023-10-05
+Henry Park_load057,EdTech Innovations_load057,75,EdTech,Content download,2024-01-14
+Iris Patel_load058,Logistics Global_load058,800,Logistics,LinkedIn outreach,2023-09-20
+Jack White_load059,Digital Marketing Agency_load059,120,Marketing,Inbound demo request,2024-01-19
+Karen Miller_load060,InsurancePro_load060,600,Insurance,Sales call,2023-12-15
+Leon Chen_load061,FinTech Startup_load061,25,FinTech,Referral,2024-01-17
+Maya Desai_load062,Agricultural Tech_load062,45,Agriculture,Content download,2024-01-16
+Nathan Brooks_load063,Enterprise Solutions Corp_load063,3500,Software,Inbound demo request,2024-01-13
+Olivia Garcia_load064,Local Restaurant Group_load064,12,Hospitality,LinkedIn outreach,2023-08-30
+Pamela White_load065,Pharma Research Inc_load065,2200,Pharmaceuticals,Sales call,2023-11-25
+Quinn Matthews_load066,Consulting Firm_load066,180,Consulting,Webinar attendee,2024-01-11
+Rachel Kim_load067,Government Agency_load067,800,Government,Content download,2023-12-10
+Samuel Lee_load068,Cybersecurity Startup_load068,60,Cybersecurity,Referral,2024-01-09
+Tina Patel_load069,Energy Solutions_load069,900,Energy,Inbound demo request,2023-10-18
+Uma Singh_load070,Event Planning Co_load070,35,Events,LinkedIn outreach,2024-01-08
+Victor Moore_load071,Real Estate Platform_load071,250,Real Estate,Sales call,2024-01-06
+Wendy Zhang_load072,Fashion Brand_load072,400,Retail,Content download,2024-01-05
+Xavier Lopez_load073,Data Analytics Firm_load073,110,Analytics,Webinar attendee,2023-12-22
+Yuki Tanaka_load074,Travel Technology_load074,55,Travel,Referral,2024-01-04
+Zara Hassan_load075,Education Institution_load075,600,Education,Inbound demo request,2023-12-05
+Aaron Benj_load076,Supply Chain Co_load076,320,Supply Chain,LinkedIn outreach,2024-01-02
+Bella Cross_load077,Legal Services Firm_load077,90,Legal,Sales call,2023-11-30
+Cassandra Jones_load078,Media & Entertainment_load078,150,Media,Content download,2024-01-01
+Test_MissingSize_load079,Test Inc_load079,NA,SaaS,Inbound demo request,2024-01-20
+Test_VeryLargeEnterprise_load080,Global Fortune 500 Corp_load080,50000,Enterprise Software,Inbound demo request,2024-01-20
+Test_Solo_load081,John Doe Consulting_load081,1,Consulting,LinkedIn outreach,2024-01-20
+Test_StaleInteraction_load082,Old Company Inc_load082,100,Manufacturing,Sales call,2022-06-15
+Test_RecentEngagement_load083,Hot Lead Corp_load083,200,SaaS,Inbound demo request,2024-01-20
+Test_MissingDate_load084,Mystery Co_load084,150,Technology,,
+Test_UnknownIndustry_load085,Mysterious Startup_load085,15,Unknown Sector,Referral,2024-01-19
+Test_VeryRecentSignup_load086,Brand New Startup_load086,2,SaaS,Inbound demo request,2024-01-20
+Test_MultipleInteractions_load087,Active Company_load087,500,Finance,Inbound demo request,2024-01-20
+Test_NoSourceInfo_load088,Source Unknown Corp_load088,300,Retail,Unknown Source,2024-01-18
+Test_HighValueMatch_load089,Perfect Fit Enterprise_load089,2000,SaaS,Inbound demo request,2024-01-20
+Test_LowValueNiche_load090,Niche Small Op_load090,5,Agriculture,LinkedIn outreach,2024-01-15
+Test_MissingName_load091,MissingCompany_load091,400,Consulting,Sales call,2024-01-19
+Test_NameOnly_load092,James Wilson_load092,NA,NA,NA,NA
+Test_PartialData_load093,Tech Partial_load093,NA,SaaS,,2024-01-20
+Test_WeekOldInteraction_load094,Week Old Corp_load094,250,Logistics,Webinar attendee,2024-01-13
+Test_MidMarketSoft_load095,Mid Market Software_load095,1500,SaaS,Content download,2024-01-18
+Test_StartupShutdown_load096,Failed Startup_load096,8,SaaS,Referral,2023-05-01
+Test_GovernmentBuyer_load097,Government Tech_load097,3000,Government,Sales call,2024-01-17
+Test_SMBAverage_load098,Average SMB Co_load098,120,Retail,Inbound demo request,2024-01-19
+Alice Chen_load099,CloudScale AI_load099,50,SaaS,Inbound demo request,2024-01-15
+Bob Rodriguez_load100,TechVentures Inc_load100,8,SaaS,LinkedIn outreach,2024-01-20
+Carol Singh_load101,National Bank Corp_load101,5000,Finance,Content download,2023-12-01
+David Moore_load102,StartupXYZ_load102,3,SaaS,Referral,2024-01-18
+Emma Thompson_load103,RetailWorks Solutions_load103,200,Retail,Inbound demo request,2023-11-10
+Frank Liu_load104,Healthcare Systems Ltd_load104,1200,Healthcare,Sales call,2024-01-12
+Grace Lee_load105,Manufacturing Co_load105,450,Manufacturing,Webinar attendee,2023-10-05
+Henry Park_load106,EdTech Innovations_load106,75,EdTech,Content download,2024-01-14
+Iris Patel_load107,Logistics Global_load107,800,Logistics,LinkedIn outreach,2023-09-20
+Jack White_load108,Digital Marketing Agency_load108,120,Marketing,Inbound demo request,2024-01-19
+Karen Miller_load109,InsurancePro_load109,600,Insurance,Sales call,2023-12-15
+Leon Chen_load110,FinTech Startup_load110,25,FinTech,Referral,2024-01-17
+Maya Desai_load111,Agricultural Tech_load111,45,Agriculture,Content download,2024-01-16
+Nathan Brooks_load112,Enterprise Solutions Corp_load112,3500,Software,Inbound demo request,2024-01-13
+Olivia Garcia_load113,Local Restaurant Group_load113,12,Hospitality,LinkedIn outreach,2023-08-30
+Pamela White_load114,Pharma Research Inc_load114,2200,Pharmaceuticals,Sales call,2023-11-25
+Quinn Matthews_load115,Consulting Firm_load115,180,Consulting,Webinar attendee,2024-01-11
+Rachel Kim_load116,Government Agency_load116,800,Government,Content download,2023-12-10
+Samuel Lee_load117,Cybersecurity Startup_load117,60,Cybersecurity,Referral,2024-01-09
+Tina Patel_load118,Energy Solutions_load118,900,Energy,Inbound demo request,2023-10-18
+Uma Singh_load119,Event Planning Co_load119,35,Events,LinkedIn outreach,2024-01-08
+Victor Moore_load120,Real Estate Platform_load120,250,Real Estate,Sales call,2024-01-06
